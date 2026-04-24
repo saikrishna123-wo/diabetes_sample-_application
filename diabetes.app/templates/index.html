@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Diabetes Care App</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🩺 Diabetes Health Checker</h1>
+
+    <form method="POST">
+        <input type="number" name="sugar" placeholder="Enter Blood Sugar (mg/dL)" required>
+        <button type="submit">Check</button>
+    </form>
+
+    {% if result %}
+        <div class="result">
+            <h2>Status: {{ result }}</h2>
+            <p>Advice: {{ diet }}</p>
+        </div>
+    {% endif %}
+</div>
+
+</body>
+</html>
